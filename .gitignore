@@ -1,0 +1,40 @@
+# Simulation and software build
+/sim_out/
+/sw/build/
+*.vcd
+*.vvp
+*.fst
+*.log
+*.wdb
+__pycache__/
+*.pyc
+
+# Local Vivado outputs
+/out/
+.Xil/
+*.jou
+*.str
+*.dcp
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.xpr
+/2022.2/
+/reportstrategies/
+/strategies/
+/tclapp/
+/-p/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bak
+*~
+
+# Vivado projects regenerated from create_vivado_proj.tcl
+/vivado/
