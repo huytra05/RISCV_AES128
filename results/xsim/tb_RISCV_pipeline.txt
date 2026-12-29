@@ -1,0 +1,47 @@
+Time resolution is 1 ps
+
+===== PIPELINE: THU TU GHI THANH GHI O TANG WB (rv32i_full.hex) =====
+  PASS   1  chu ky   5                  addi x 1 = fffffffb
+  PASS   2  chu ky   6                  addi x 2 = 00000007
+  PASS   3  chu ky   7                   lui x 3 = 12345000
+  PASS   4  chu ky   8                 auipc x 4 = 0000100c
+  PASS   5  chu ky  30                  addi x 5 = 00000001
+  PASS   6  chu ky  32                  addi x 6 = 00000001
+  PASS   7  chu ky  33                   jal x 7 = 0000004c
+  PASS   8  chu ky  35                  addi x 8 = 00000060
+  PASS   9  chu ky  36                  jalr x 9 = 00000058
+  PASS  10  chu ky  40                  addi x10 = 00000040
+  PASS  11  chu ky  41                   lui x11 = 80818000
+  PASS  12  chu ky  42                  addi x11 = 80818283
+  PASS  13  chu ky  44                    lb x12 = ffffff83
+  PASS  14  chu ky  45                   lbu x13 = 00000082
+  PASS  15  chu ky  46                    lh x14 = ffff8081
+  PASS  16  chu ky  47                   lhu x15 = 00008283
+  PASS  17  chu ky  50        lw (sau sb+sh) x16 = 00070783
+  PASS  18  chu ky  51                  slti x17 = 00000001
+  PASS  19  chu ky  52                  andi x18 = 00000083
+  PASS  20  chu ky  53                  srai x19 = fffffffd
+  PASS  21  chu ky  54                  xori x20 = fffffff8
+  PASS  22  chu ky  55                   add x21 = 00000002
+  PASS  23  chu ky  56                   sub x22 = 0000000c
+  PASS  24  chu ky  57                   sll x23 = 00000380
+  PASS  25  chu ky  58                   slt x24 = 00000001
+  PASS  26  chu ky  59                  sltu x25 = 00000000
+  PASS  27  chu ky  60                   xor x26 = fffffffc
+  PASS  28  chu ky  61                   srl x27 = 01010305
+  PASS  29  chu ky  62                   sra x28 = ff010305
+  PASS  30  chu ky  63                    or x29 = ffffffff
+  PASS  31  chu ky  64                   and x30 = 00000003
+  PASS  32  chu ky  65                 sltiu x 5 = 00000000
+  PASS  33  chu ky  66                   ori x 6 = 000000f7
+  PASS  34  chu ky  67                  slli x 8 = 70000000
+  PASS  35  chu ky  68                  srli x10 = 0000000f
+
+===== KIEM TRA CUOI =====
+  PASS  CPU dang o vong halt (PC = 000000d8)
+  Da kiem tra gia tri cuoi cua x0..x31
+  Lenh ghi thanh ghi cuoi cung xong o chu ky 68
+
+>>> TAT CA TEST PASS <<<
+
+$finish called at time : 897 ns : File "tb/core/tb_RISCV_pipeline.v" Line 163

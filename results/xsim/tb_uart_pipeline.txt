@@ -1,0 +1,20 @@
+Time resolution is 1 ps
+---------------- TERMINAL ----------------
+
+
+=== RISC-V RV32I pipeline 5 tang ===
+
+Tong 1..100 = 5050 (0x000013BA)
+
+Go phim bat ky, CPU gui lai chu hoa. ESC de thoat.
+
+AB1
+
+
+
+Bye!
+
+------------------------------------------
+main() tra ve 5050, 138 ky tu nhan qua TX, 88514 chu ky
+>>> XONG <<<
+$finish called at time : 885165 ns : File "tb/system/tb_uart_pipeline.v" Line 130

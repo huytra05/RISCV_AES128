@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+=== BENCHMARK AES-128 ECB (100 MHz, cung CPU RV32I) ===
+  main() tra ve : 1 (1 = SW & HW khop hoan toan)
+  Khoi tao khoa : SW = 1509 cyc | HW = 57 cyc | Speedup = 26.47x
+  1 khoi        : SW = 6431 cyc (64.31 us) | HW = 66 cyc (0.66 us) | Speedup = 97.44x
+  16 khoi       : SW = 102904 cyc (1029.04 us) | HW = 1079 cyc (10.79 us) | Speedup = 95.37x
+  64 khoi       : SW = 411592 cyc (4115.92 us) | HW = 4295 cyc (42.95 us) | Speedup = 95.83x
+  Loi HW (START->DONE): 14 cyc/khoi | Chi phi giao tiep MMIO (1 khoi): ~52 cyc
+  Thong luong 64 khoi (1024 B @ 100 MHz): SW = 248.79 KB/s | HW = 23841.68 KB/s
+>>> TAT CA TEST PASS <<<
+$finish called at time : 5294165 ns : File "tb/system/tb_aes_bench.v" Line 120

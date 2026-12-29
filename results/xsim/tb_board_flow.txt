@@ -1,0 +1,54 @@
+Time resolution is 1 ps
+Nap 866 lenh tu ../../../../../../tb/data/prog_aes_hw_test/imem_board.hex qua UART ...
+Da nap xong. Go G:
+---------------- TERMINAL ----------------
+ G
+
+RUN...
+
+=== AES-128 phan cung tren RISC-V ===
+
+ECB enc : 69c4e0d86a7b0430d8cdb78070b4c55a  OK
+
+ECB dec : 00112233445566778899aabbccddeeff  OK
+
+CBC enc1: 7649abac8119b246cee98e9b12e9197d  OK
+
+CBC enc2: 5086cb9b507219ee95db113a917678b2  OK
+
+CBC dec1: 6bc1bee22e409f96e93d7e117393172a  OK
+
+CBC dec2: ae2d8a571e03ac9c9eb76fac45af8e51  OK
+
+CTR 1   : 874d6191b620e3261bef6864990db6ce  OK
+
+CTR 2   : 9806f66b7970fdff8617187bb9fffdff  OK
+
+=== TAT CA DUNG ===
+
+
+
+HALT  so chu ky = 0x00012f71
+
+x00=00000000  x01=00000030  x02=00002000  x03=00000000
+
+x04=00000000  x05=00001000  x06=00000001  x07=00000000
+
+x08=00000000  x09=00000000  x10=00000001  x11=00001f80
+
+x12=10000000  x13=00000000  x14=10000004  x15=00000000
+
+x16=fffffffc  x17=10000000  x18=00000000  x19=00000000
+
+x20=00000000  x21=00000000  x22=00000000  x23=00000000
+
+x24=00000000  x25=00000000  x26=00000000  x27=00000000
+
+x28=00000000  x29=00000000  x30=00000000  x31=00000000
+
+
+
+0000>
+------------------------------------------
+>>> TAT CA TEST PASS <<<  (thay "TAT CA DUNG")
+$finish called at time : 24270205 ns : File "tb/system/tb_board_flow.v" Line 114

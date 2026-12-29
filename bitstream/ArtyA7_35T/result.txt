@@ -1,0 +1,1 @@
+top=RISCV_ArtyA7_uart part=xc7a35ticsg324-1L clk=100MHz wns=0.346 whs=0.028
